@@ -46,3 +46,4 @@ Stop and remove the container:
 | Monitoring and logging | Planned |
 
 I update this table as I complete each stage.
+
