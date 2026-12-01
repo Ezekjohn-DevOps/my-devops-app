@@ -20,6 +20,16 @@ how code is built, tested, shipped, run, and watched.
 ## Run tests
     pytest
 
+## Run with Docker
+    docker build -t my-devops-app .
+    docker run -d -p 5000:5000 --name my-devops-app my-devops-app
+    curl http://localhost:5000/health
+
+Stop and remove the container:
+
+    docker stop my-devops-app
+    docker rm my-devops-app
+
 ## Learning roadmap
 
 | Area | Status |
@@ -27,7 +37,7 @@ how code is built, tested, shipped, run, and watched.
 | Linux and the command line | In progress |
 | Git and GitHub | Done |
 | Bash scripting | Planned |
-| Docker | Planned |
+| Docker | Done |
 | CI/CD with GitHub Actions | Planned |
 | Networking basics | Planned |
 | Cloud (AWS) | Planned |
