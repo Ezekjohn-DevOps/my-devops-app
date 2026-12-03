@@ -36,10 +36,10 @@ Stop and remove the container:
 |---|---|
 | Linux and the command line | In progress |
 | Git and GitHub | Done |
-| Bash scripting | Planned |
+| Bash scripting | Done |
 | Docker | Done |
 | CI/CD with GitHub Actions | Planned |
-| Networking basics | Planned |
+| Networking basics | Done |
 | Cloud (AWS) | Planned |
 | Infrastructure as Code (Terraform) | Planned |
 | Kubernetes | Planned |
