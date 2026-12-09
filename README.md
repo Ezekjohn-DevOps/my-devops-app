@@ -34,16 +34,21 @@ Stop and remove the container:
 
 | Area | Status |
 |---|---|
+| DevOps culture and fundamentals | Done |
 | Linux and the command line | In progress |
+| Networking basics | Done |
 | Git and GitHub | Done |
 | Bash scripting | Done |
 | Docker | Done |
-| CI/CD with GitHub Actions | Planned |
-| Networking basics | Done |
-| Cloud (AWS) | Planned |
+| Cloud computing (AWS) | Planned |
 | Infrastructure as Code (Terraform) | Planned |
-| Kubernetes | Planned |
+| Terraform real-world scenarios | Planned |
+| CI/CD with GitHub Actions | Planned |
+| Advanced CI/CD and deployment strategies | Planned |
+| Kubernetes fundamentals | Planned |
+| Kubernetes production readiness and Helm | Planned |
 | Monitoring and logging | Planned |
+| CI/CD for Kubernetes and final project | Planned |
 
 I update this table as I complete each stage.
 
