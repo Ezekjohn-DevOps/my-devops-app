@@ -37,8 +37,8 @@ Stop and remove the container:
 | DevOps culture and fundamentals | Done |
 | Linux and the command line | In progress |
 | Networking basics | Done |
-| Git and GitHub | Done |
 | Bash scripting | Done |
+| Git and GitHub | Done |
 | Docker | Done |
 | Cloud computing (AWS) | Planned |
 | Infrastructure as Code (Terraform) | Planned |
